@@ -1,6 +1,6 @@
 Welcome to the oekofen-pellematic wiki!
 
-This python script gets the sensor data from the Touch web interface and store them into a InfluxDB database.
+This python script gets the sensor data from the Touch web interface and store them into a InfluxDB database. With Grafana you can display the data.
 
 ![](https://github.com/Gransi/oekofen-pellematic/blob/master/Oekofen_example.png)
 
